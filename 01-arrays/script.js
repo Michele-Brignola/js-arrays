@@ -8,6 +8,8 @@ console.log(teachers);
 
 // 2. Sostituisci il quinto insegnante nell'array teachers con 'Patrick'
 teachers.splice(4, 1, `Patrick`);
+// Oppure: 
+// teachers[4] = `Patrick`
 console.log(`Carlo sostituito con ${teachers[4]}`);
 console.log(teachers);
 

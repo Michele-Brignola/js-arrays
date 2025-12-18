@@ -21,10 +21,18 @@ console.log(`Rimosso Ed: ${teachers}`);
 
 // 4. Verifica se 'Fabio' è presente nell'array teachers
 // e salva il risultato nella variabile isFabioPresent
-const isFabioPresent = teachers.includes(`Fabio`);
+let isFabioPresent = teachers.includes(`Fabio`);
+// Oppure:
+// for (let i = 0; i < teachers.length; i++) {
+//   if (teachers[i] === `Fabio`) {
+//     isFabioPresent = true
+//   }
+// }
 console.log(`Fabio è presente?: ${isFabioPresent}`);
 console.log(teachers);
 
 // 5. Unisci tutti gli insegnanti nell'array teachers in una stringa separata da virgole e salvala nella variabile teachersString
-const teachersString = teachers.join(`', '`);
+for (let i = 0; i < teachers.length; i++) {
+  teachersString += `'${teachers[i]}',`
+}
 console.log(`La stringa: ${teachersString}`);
