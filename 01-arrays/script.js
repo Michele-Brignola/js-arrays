@@ -11,6 +11,11 @@ teachers.splice(4, 1, `Patrick`);
 console.log(`Carlo sostituito con ${teachers[4]}`);
 console.log(teachers);
 
+// 3. Rimuovi l'ultimo insegnante dall'array e salvalo nella variabile lastTeacher qui sotto
+const lastTeacher = teachers.pop();
+console.log(`L'ultimo insegnate rimosso è ${lastTeacher}`);
+console.log(teachers);
+
 // 4. Rimuovi il primo insegnante dall'array e salvalo nella variabile firstTeacher qui sotto
 const firstTeacher = teachers.shift();
 console.log(`Rimosso il primo insegnante (${firstTeacher})`);
